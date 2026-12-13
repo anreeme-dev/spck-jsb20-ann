@@ -1,0 +1,252 @@
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar đỏ đen */
+.navbar-home {
+    background-color: #000000;
+    border-bottom: 2px solid #e50914;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.navbar-brand {
+    color: #e50914 !important;
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* Nút bấm Netflix */
+.btn-netflix {
+    background-color: #e50914;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-netflix:hover {
+    background-color: #f40612;
+    color: white;
+    transform: scale(1.03);
+}
+
+/* Nội dung chính & Chi tiết phim */
+.main-container {
+    padding: 120px 40px 50px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.detail-container {
+    padding: 120px 40px 50px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    border: 1px solid #333;
+}
+
+/* Kiểu hiển thị chi tiết phim thuần túy (chia 2 cột ngang) */
+.movie-detail-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.poster-box {
+    flex: 0 0 320px;
+}
+
+.info-box {
+    flex: 1;
+}
+
+/* Danh sách phim dạng lưới ngang */
+.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+/* Thẻ card từng bộ phim (Chia chuẩn 4 cột trên 1 hàng, không bị rớt dòng) */
+.card {
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 220px;
+    max-width: calc(25% - 15px);
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Định dạng ảnh poster bên trong card */
+.card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Tiêu đề link tên phim bên dưới ảnh */
+.card a {
+    display: block;
+    padding: 12px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Hiệu ứng khi rê chuột vào link hoặc card */
+.card a:hover {
+    color: #e50914;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    border-color: #e50914;
+}
+
+/* Footer */
+footer {
+    background-color: #000000;
+    border-top: 2px solid #e50914;
+    padding: 30px 40px;
+    color: #ffffff;
+    margin-top: 50px;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+.footer-box h2 {
+    color: #d80000;
+    margin: 0 0 5px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.footer-box p {
+    margin: 0;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.copyright {
+    color: #ccc;
+    font-size: 14px;
+    padding-top: 20px;
+    text-align: left;
+}
+
+.feedback-container {
+    padding: 140px 20px 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.feedback-box {
+    background-color: #000;
+    border: 1px solid #333;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.feedback-box h1 {
+    color: #e50914;
+    margin-bottom: 20px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: #fff;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.success-alert {
+    background-color: #2ecc71;
+    color: #000;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    margin-top: 5px;
+}
+
+/* Ẩn hoàn toàn các nút radio (dấu chấm tròn) */
+.star-rating input[type="radio"] {
+    display: none;
+}
+
+/* Định dạng ngôi sao */
+.star-rating label {
+    font-size: 2rem;
+    color: #444; /* Màu xám tối mặc định */
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s;
+    display: inline-block;
+}
+
+/* Hiệu ứng khi rê chuột hoặc khi được chọn thì chuyển sang màu vàng */
+.star-rating input[type="radio"]:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #f5c518; /* Màu vàng sao */
+}
+
+/* Lưu ý: Để chọn từ trái sang phải chuẩn xác, ta đảo ngược chiều flex khi hover */
+.star-rating {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}

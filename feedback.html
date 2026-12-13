@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góp ý & Báo lỗi - Netflix</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <a class="navbar-brand" >NETFLIX</a>
+        </div>
+        <div class="nav-links">
+            <a href="main.html" class="nav-item">Trang chủ</a>
+            <a href="feedback.html" class="nav-item">Đánh giá</a>
+            <a href="gioithieu.html" class="nav-item">Giới thiệu</a>
+        </div>
+    </nav>
+
+
+    <!-- ================= FORM FEEDBACK ================= -->
+    <div class="feedback-container">
+        <div class="feedback-box">
+            <h1>Góp ý & Báo lỗi</h1>
+            <p class="feedback-desc">Hãy chia sẻ trải nghiệm của bạn hoặc báo lỗi để giúp chúng tôi cải thiện dịch vụ tốt hơn.</p>
+
+            <form id="feedbackForm" onsubmit="handleFeedback(event)">
+                <!-- Loại phản hồi -->
+                <div class="form-group">
+                    <label for="feedbackType">Loại ý kiến:</label>
+                    <select id="feedbackType" class="form-control">
+                        <option value="" disabled selected>-- Chọn loại phản hồi --</option>
+                        <option value="gop-y">Góp ý tính năng / Giao diện</option>
+                        <option value="bao-loi">Báo lỗi (Link hỏng, lỗi hiển thị,...)</option>
+                        <option value="yeu-cau-phim">Yêu cầu thêm phim mới</option>
+                    </select>
+                </div>
+
+                <!-- Đánh giá số sao -->
+                
+                    <div class="form-group">
+                        <label>Đánh giá trải nghiệm:</label>
+                        <div class="star-rating" required>
+                            <input type="radio" id="star5" name="rating" value="5">
+                            <label for="star5" title="5 sao"><i class="fas fa-star"></i></label>
+        
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4" title="4 sao"><i class="fas fa-star"></i></label>
+        
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3" title="3 sao"><i class="fas fa-star"></i></label>
+        
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2" title="2 sao"><i class="fas fa-star"></i></label>
+        
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1" title="1 sao"><i class="fas fa-star"></i></label>
+                        </div>
+                    </div>
+
+
+                <!-- Nội dung góp ý -->
+                <div class="form-group">
+                    <label for="feedbackContent">Nội dung chi tiết:</label>
+                    <textarea id="feedbackContent" class="form-control" rows="5" placeholder="Nhập ý kiến hoặc mô tả lỗi bạn gặp phải..." ></textarea>
+                </div>
+
+                <!-- Nút gửi -->
+                <button type="submit" class="btn-netflix w-100">Gửi Phản Hồi</button>
+            </form>
+
+            <!-- Thông báo thành công (Ẩn mặc định) -->
+            <div id="successMessage" class="success-alert" style="display: none;">
+                ✓ Cảm ơn bạn! Phản hồi của bạn đã được gửi thành công.
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-box">
+            <div>
+                <h2>NETFLIX</h2>
+                <p>Khám phá thế giới phim ảnh đỉnh cao và hấp dẫn.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Netflix-Style. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT XỬ LÝ GỬI ================= -->
+<script>
+        function handleFeedback(event) {
+            event.preventDefault(); // Ngăn trang web bị load lại
+            document.getElementById('feedbackForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar đỏ đen */
+.navbar {
+    background-color: #000000;
+    border-bottom: 2px solid #e50914;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    justify-content: space-between; /* Quan trọng: Đẩy 2 đầu sang hai phía trái - phải */
+    box-sizing: border-box;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar-brand {
+    color: #e50914 !important;
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.btn-intro {
+    background-color: transparent;
+    border: 1px solid #777;
+    color: white;
+    padding: 5px 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px; /* Khoảng cách giữa các button */
+    align-items: center;
+}
+
+/* Định dạng các đường link thành Button */
+.nav-item {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2); 
+    padding: 8px 16px; 
+    border-radius: 4px; 
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+    display: inline-block;
+}
+
+
+.nav-item:hover {
+    background-color: #e50914; 
+    border-color: #e50914; 
+    color: #ffffff;
+    transform: translateY(-1px); 
+}
+
+.btn-intro:hover {
+    background-color: #333;
+    color: white;
+}
+
+/* Nội dung chính */
+.main-container {
+    padding: 120px 40px 50px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề chào mừng */
+.welcome-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.welcome-section h1 {
+    color: #e50914;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.welcome-section p {
+    color: #fff;
+    font-size: 1.15rem;
+}
+
+/* Tiêu đề từng thể loại phim */
+.category-title {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    border-left: 4px solid #e50914;
+    padding-left: 12px;
+    font-weight: bold;
+}
+
+/* Khung lưới chứa các sản phẩm/phim dạng ngang */
+.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Thẻ card từng bộ phim */
+.card {
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 6px;
+    flex: 1;
+    width: 220px; /* Hoặc điều chỉnh độ rộng tùy ý bạn */
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Định dạng ảnh poster bên trong card */
+.card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Tiêu đề link tên phim bên dưới ảnh */
+.card a {
+    display: block;
+    padding: 12px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Hiệu ứng khi rê chuột vào card -> Phóng to lên và viền đỏ */
+.card:hover {
+    transform: scale(1.05);
+    border-color: #e50914;
+}
+
+.card a:hover {
+    color: #e50914;
+}
